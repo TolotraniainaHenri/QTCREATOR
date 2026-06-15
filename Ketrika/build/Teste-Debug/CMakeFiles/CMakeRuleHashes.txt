@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+a215b69266c34609ab1dbcee93d1dc0a CMakeFiles/addition_autogen
+a215b69266c34609ab1dbcee93d1dc0a CMakeFiles/addition_autogen_timestamp_deps
+6f50b8b2546927843c310241b0b9a635 addition_autogen/timestamp

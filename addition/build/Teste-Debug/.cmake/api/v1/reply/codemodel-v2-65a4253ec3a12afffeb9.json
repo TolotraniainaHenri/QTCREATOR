@@ -1,0 +1,79 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-eaa8c83df07f9744f5b7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.5"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "addition",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "addition::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-addition-Debug-77e2c93b502893609a58.json",
+					"name" : "addition",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "addition_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-addition_autogen-Debug-fa549ba03f7fe45a7f37.json",
+					"name" : "addition_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "addition_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-addition_autogen_timestamp_deps-Debug-a724087170137e15969f.json",
+					"name" : "addition_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/henri/Doc Projet/qtcreator/teste/addition/build/Teste-Debug",
+		"source" : "/home/henri/Doc Projet/qtcreator/teste/Ketrika"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}
